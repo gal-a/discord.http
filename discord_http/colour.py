@@ -66,6 +66,10 @@ class Colour:
         """ Returns whether the colour is considered light based on perceived luminance. """
         return not self.is_dark()
 
+    def is_grey(self) -> bool:
+        """ Returns whether the colour is a shade of grey, with equal red, green and blue. """
+        return self.r == self.g == self.b
+
     def to_rgb(self) -> tuple[int, int, int]:
         """ Returns the RGB values of the colour`. """
         return (self.r, self.g, self.b)
